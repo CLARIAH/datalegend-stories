@@ -27,7 +27,7 @@ website:
   title: "dataLegend data stories"
   description: "Data stories on economic and social history: text, queries and charts over Linked Data, by the IISG and others."
   site-url: https://stories.datalegend.net
-  repo-url: https://github.com/CLARIAH/wp4-stories
+  repo-url: https://github.com/CLARIAH/datalegend-stories
   repo-actions: [issue]
   page-navigation: false
   navbar:
@@ -40,7 +40,7 @@ website:
       - href: https://datalegend.net
         text: datalegend.net
       - icon: github
-        href: https://github.com/CLARIAH/wp4-stories
+        href: https://github.com/CLARIAH/datalegend-stories
         aria-label: This site on GitHub
   page-footer:
     left: "dataLegend · part of [CLARIAH](https://www.clariah.nl)"

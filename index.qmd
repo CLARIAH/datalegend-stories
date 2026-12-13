@@ -176,7 +176,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">HISCO occupational codes across languages, written as a Markdown data story.</p>
 <p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
-<p class="links"><a href="https://github.com/CLARIAH/wp4-stories/blob/master/stories/swedish_hisco_codes.md">Open the first version (Markdown, on GitHub)</a></p>
+<p class="links"><a href="https://github.com/CLARIAH/datalegend-stories/blob/main/stories/swedish_hisco_codes.md">Open the first version (Markdown, on GitHub)</a></p>
 
 </div></article>
 <article class="story-card" id="first--iisg--andb-kg"><a class="thumb" href="iisg/andb-kg/" style="background-image:url('/assets/imgs/andb-logo200.png');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">

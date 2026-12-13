@@ -1,6 +1,46 @@
-# wp4-stories
-Data stories
+# dataLegend data stories
 
-Data stories are a new concept in digital humanities, data science and data journalism. Unlike blogs, scientific articles or newspaper articles claims are directly linked to the underlying data. Meaning you can directly look at the data yourself and even edit the output, providing a more objective 'story'. For example, during migration 'crises' data often focus on a short period at hand, comparing data from last month to the quarter before, leading to enormous spikes in the data and more importantly unfounded claims on where it will end in the future. With data stories you can edit such a graph, allowing for a bigger span in time and compare the influx to past migration 'crises', providing a more accurate view on the exceptionalism of such 'crises'.
+Source of <https://stories.datalegend.net>: the gallery of dataLegend data
+stories on economic and social history, by the International Institute of
+Social History (IISG), its students and the projects it hosted.
 
-Read the stories here: [stories.datalegend.net](https://stories.datalegend.net)
+Data stories combine a narrative with live queries on Linked Data. From 2018
+they ran on dataLegend's data platform Druid (druid.datalegend.net), which
+closed at the end of 2026. This site keeps them:
+
+- **Druid stories:** PDF snapshots taken in December 2026 (`pdf/`).
+- **Stories preserved in full,** with their data and rerunnable queries, in
+  their own repositories:
+  [datalegend-strikes](https://github.com/CLARIAH/datalegend-strikes),
+  [datalegend-labourconflicts](https://github.com/CLARIAH/datalegend-labourconflicts) and
+  [datalegend-deaths-1910-1920](https://github.com/CLARIAH/datalegend-deaths-1910-1920).
+- **First-generation stories (2018-2021)** from the CLARIAH project in which
+  data stories were developed: the original pages are kept as they were in
+  the story folders (`catasto/`, `iisg/`, `replication_map/` and so on). Their
+  live queries no longer run; a notice on each page says so. Where a later
+  story has the same or a similar name, the old address forwards to it.
+
+## History
+
+This repository continues
+[CLARIAH/wp4-stories](https://github.com/CLARIAH/wp4-stories), the
+first-generation site, which stays as it was. Its full history is included
+here.
+
+## Building
+
+A Quarto website, set up like [datalegend.net](https://github.com/CLARIAH/datalegend.net).
+GitHub Actions renders it and publishes it to GitHub Pages on every push to
+`main`. To preview locally:
+
+```bash
+quarto preview
+```
+
+The gallery (`index.qmd`, `pdf/`, `thumbs/`) is generated from the Druid
+export, which is not public.
+
+## Rights
+
+The stories remain the work of their authors, and images in them remain with
+their sources.
