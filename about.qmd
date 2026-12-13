@@ -7,8 +7,8 @@ data behind them together, and can rerun or adapt each query.
 
 ## Where they come from
 
-The idea of data stories was developed within [CLARIAH](https://www.clariah.nl), the Dutch research
-infrastructure for the humanities, together with [Triply](https://triply.cc). The first stories, from
+Data stories were developed by [CLARIAH](https://www.clariah.nl), the Dutch research
+infrastructure for the humanities, and [Triply](https://triply.cc). The first stories, from
 2018, were web pages that ran their queries on dataLegend's data platform as they loaded; they are
 still on this site as *first-generation data stories*. From 2020 most stories were written in the
 story editor of Druid (`druid.datalegend.net`), dataLegend's TriplyDB instance, by researchers of
