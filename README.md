@@ -8,7 +8,8 @@ Data stories combine a narrative with live queries on Linked Data. From 2018
 they ran on dataLegend's data platform Druid (druid.datalegend.net), which
 closed at the end of 2026. This site keeps them:
 
-- **Druid stories:** PDF snapshots taken in December 2026 (`pdf/`).
+- **Druid stories:** PDF snapshots taken in December 2026 (`pdf/`), also preserved in
+  DataverseNL: [doi:10.34894/ULI7VP](https://doi.org/10.34894/ULI7VP).
 - **Stories preserved in full,** with their data and rerunnable queries, in
   their own repositories:
   [datalegend-strikes](https://github.com/CLARIAH/datalegend-strikes),

@@ -23,6 +23,9 @@ saved as PDF snapshots in December 2026. A story is left out only when its core 
 its queries or data no longer existed). Where a later story has the same or a similar name as a
 first-generation one, the later version replaces it.
 
+All snapshots, with a list of their authors and original addresses, are preserved in DataverseNL:
+[doi:10.34894/ULI7VP](https://doi.org/10.34894/ULI7VP).
+
 Three stories were preserved in full, with their data in [DataverseNL](https://dataverse.nl) and
 rerunnable queries on GitHub:
 
