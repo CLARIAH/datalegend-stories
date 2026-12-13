@@ -15,8 +15,9 @@ International Institute of Social History (IISG), its students and the projects 
 :::
 
 Data stories combine a narrative with live queries on Linked Data, so readers can see, rerun and
-adapt the analysis behind each claim. From 2018 these stories ran on dataLegend's data platform
-Druid. Druid closed at the end of 2026; this page keeps the stories as they were. Most are
+adapt the analysis behind each claim. From 2018 these stories ran on Druid, dataLegend's
+triplestore, at druid.datalegend.net. At the end of 2026 Druid moved from TriplyDB to LDMax; the
+stories only worked on TriplyDB, so this page keeps them as they were. Most are
 snapshots (PDF) taken in December 2026; three are preserved in full, with their data and queries.
 Where a query no longer worked, it was fixed if a small change was enough; where something could
 not be restored, the story says so. [More about this collection](about.qmd).
@@ -103,7 +104,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>Linked Data replication of historical GIS</h3>
 <p class="meta">2021 · first-generation data story</p>
 <p class="summary">Replicating a historical GIS map with open Linked Data on Dutch municipalities.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="replication_map/">Open the first version</a></p>
 
 </div></article>
@@ -151,7 +152,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>IISG collection stories</h3>
 <p class="meta">2019 · first-generation data story</p>
 <p class="summary">Stories from the IISG collections told with the IISG Knowledge Graph.</p>
-<p class="note">Its queries ran live on Druid; it still worked in December 2026 and was saved as PDF.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance; it still worked in December 2026 and was saved as PDF.</p>
 <p class="links"><a href="iisg/collection-stories/">Open the first version</a> <a href="pdf/first/iisg/collection-stories.pdf">snapshot (PDF)</a> <span class=meta>(2 pages)</span></p>
 
 </div></article>
@@ -159,7 +160,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>Growth and inequality</h3>
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">Why are some countries rich and others poor? Long-term economic growth from the Clio-Infra data.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="growthAndInequalty/">Open the first version</a></p>
 
 </div></article>
@@ -167,7 +168,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>The value of occupations</h3>
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">Determining &#x27;high&#x27; and &#x27;low&#x27; occupations in the historical occupational structure.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="codingHistoricalOccupations/">Open the first version</a></p>
 
 </div></article>
@@ -175,7 +176,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>Querying occupational codes in multiple languages</h3>
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">HISCO occupational codes across languages, written as a Markdown data story.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="https://github.com/CLARIAH/datalegend-stories/blob/main/stories/swedish_hisco_codes.md">Open the first version (Markdown, on GitHub)</a></p>
 
 </div></article>
@@ -183,7 +184,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>IISG Knowledge Graph: diamond workers</h3>
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">The diamond workers&#x27; union (ANDB) data in the IISG Knowledge Graph.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="iisg/andb-kg/">Open the first version</a></p>
 
 </div></article>
@@ -191,7 +192,7 @@ Stories by the IISG and its projects, showing what can be done with its collecti
 <h3>IISG Knowledge Graph: data quality</h3>
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">The quality of the IISG Knowledge Graph, compared with a version from 2017.</p>
-<p class="note">Its queries ran live on Druid; two pages still worked in December 2026 and were saved as PDF.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance; two pages still worked in December 2026 and were saved as PDF.</p>
 <p class="links"><a href="iisg/collections-data-quality/">Open the first version</a> <a href="pdf/first/iisg/collections-data-quality/page/qc-1-person-entities.pdf">snapshot of qc-1-person-entities (PDF)</a> <span class=meta>(1 pages)</span> <a href="pdf/first/iisg/collections-data-quality/page/qi-1-datetime.pdf">snapshot of qi-1-datetime (PDF)</a> <span class=meta>(2 pages)</span></p>
 
 </div></article>
@@ -380,7 +381,7 @@ Research projects and workshops that used dataLegend to publish and explore thei
 <h3>Amsterdam Time Machine demonstrator</h3>
 <p class="meta">2019 · first-generation data story</p>
 <p class="summary">Time travel through Amsterdam with linguistic, entertainment and social-economic data.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="clariah-atm/">Open the first version</a></p>
 
 </div></article>
@@ -388,7 +389,7 @@ Research projects and workshops that used dataLegend to publish and explore thei
 <h3>&#x27;t Vliegend Hart (Netwerk Maritieme Bronnen)</h3>
 <p class="meta">2018 · first-generation data story</p>
 <p class="summary">Demonstration for the Netwerk Maritieme Bronnen: the VOC ship &#x27;t Vliegend Hart, from 1730.</p>
-<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="note">Its queries ran live on Druid&#x27;s TriplyDB instance and no longer run; the text remains.</p>
 <p class="links"><a href="netwerk-maritieme-bronnen/">Open the first version</a></p>
 
 </div></article>

@@ -9,15 +9,17 @@ data behind them together, and can rerun or adapt each query.
 
 Data stories were developed by [CLARIAH](https://www.clariah.nl), the Dutch research
 infrastructure for the humanities, and [Triply](https://triply.cc). The first stories, from
-2018, were web pages that ran their queries on dataLegend's data platform as they loaded; they are
-still on this site as *first-generation data stories*. From 2020 most stories were written in the
-story editor of Druid (`druid.datalegend.net`), dataLegend's TriplyDB instance, by researchers of
+2018, were web pages that ran their queries on dataLegend's triplestore Druid as they loaded; they
+are still on this site as *first-generation data stories*. From 2020 most stories were written in
+the story editor of TriplyDB, on which Druid then ran (`druid.datalegend.net`), by researchers of
 the International Institute of Social History (IISG), by students in the Linked Data courses we
 teach, and by projects that used the platform.
 
 ## Why snapshots
 
-Druid closed at the end of 2026. Before it did, every public story was checked: queries that broke
+At the end of 2026 Druid moved from TriplyDB to [LDMax](https://ldmax.nl/organisaties/iisg), and
+the TriplyDB instance at `druid.datalegend.net` ended. The stories and their live queries only
+worked there. Before it ended, every public story was checked: queries that broke
 on later versions of the platform were fixed where a small change was enough, and the stories were
 saved as PDF snapshots in December 2026. A story is left out only when its core was lost (most of
 its queries or data no longer existed). Where a later story has the same or a similar name as a

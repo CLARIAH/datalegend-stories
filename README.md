@@ -5,8 +5,9 @@ stories on economic and social history, by the International Institute of
 Social History (IISG), its students and the projects it hosted.
 
 Data stories combine a narrative with live queries on Linked Data. From 2018
-they ran on dataLegend's data platform Druid (druid.datalegend.net), which
-closed at the end of 2026. This site keeps them:
+they ran on Druid, dataLegend's triplestore, at druid.datalegend.net. At the
+end of 2026 Druid moved from TriplyDB to LDMax; the stories and their live
+queries only worked on TriplyDB. This site keeps them:
 
 - **Druid stories:** PDF snapshots taken in December 2026 (`pdf/`), also preserved in
   DataverseNL: [doi:10.34894/ULI7VP](https://doi.org/10.34894/ULI7VP).
